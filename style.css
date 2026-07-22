@@ -1,0 +1,391 @@
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px 20px;
+
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("fon.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero-content h1{
+    font-size:75px;
+    color:#fff;
+    margin:20px 0;
+}
+
+.hero-content h2{
+    font-size:45px;
+    color:white;
+    margin-bottom:25px;
+}
+
+.hero-content p{
+    color:white;
+    font-size:22px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:35px;
+    padding:15px 45px;
+    background:#cda434;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    font-size:18px;
+}
+
+.btn:hover{
+    background:#b88d18;
+}
+
+/* MUSIC */
+.music{
+    width:100%;
+    padding:70px 20px;
+    margin:0;
+    background:#fffaf5;
+}
+
+.music .card{
+    max-width:700px;
+    margin:0 auto;
+    text-align:center;
+    background:white;
+    padding:50px;
+    border-radius:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.music h2{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.music p{
+    margin-bottom:30px;
+    font-size:18px;
+}
+
+.music-player{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.disc{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    background:
+    radial-gradient(circle,#444 0,#111 60%,#000 100%);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.disc:hover{
+    transform:scale(1.05);
+}
+
+.disc.playing{
+    animation:spin 4s linear infinite;
+}
+
+.disc-center{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#d4af37;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:28px;
+}
+
+@keyframes spin{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background:#f8f6f2;
+    color:#444;
+    line-height:1.7;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+
+    /* ФОН СУРЕТІ ОСЫНДА */
+    background-image:
+    linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),
+    url("dn.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+}
+img{
+    max-width:100%;
+    height:auto;
+}
+
+.hero-content{
+    max-width:750px;
+}
+
+.welcome{
+    color:#fff;
+    letter-spacing:4px;
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-family:'Cormorant Garamond',serif;
+    color:#fff;
+    font-size:90px;
+    margin-bottom:15px;
+}
+
+.hero h2{
+    font-family:'Cormorant Garamond',serif;
+    color:#fff;
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero-text{
+    color:#fff;
+    font-size:21px;
+    margin-bottom:35px;
+}
+
+.btn{
+
+    display:inline-block;
+    text-decoration:none;
+    color:#fff;
+    background:#c6a13a;
+    padding:15px 45px;
+    border-radius:50px;
+    transition:.3s;
+
+}
+
+.btn:hover{
+    background:#af8b28;
+}
+
+/* =========================
+   SECTION
+========================= */
+
+section{
+    padding:90px 20px;
+}
+
+.card{
+
+    max-width:850px;
+    margin:auto;
+    background:#fff;
+    border-radius:25px;
+    padding:45px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+.card h2{
+
+    font-family:'Cormorant Garamond',serif;
+    color:#b58c1d;
+    font-size:45px;
+    margin-bottom:25px;
+
+}
+
+.card p{
+    font-size:20px;
+    margin:18px 0;
+}
+
+/* =========================
+   PHOTO
+========================= */
+
+.photo img{
+
+    width:320px;
+    border-radius:20px;
+    margin-top:20px;
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+/* =========================
+   CALENDAR
+========================= */
+
+.calendar{
+    text-align:center;
+}
+
+.calendar h2{
+
+    font-family:'Cormorant Garamond',serif;
+    color:#b58c1d;
+    font-size:45px;
+    margin-bottom:30px;
+
+}
+
+.calendar-box{
+
+    width:280px;
+    margin:auto;
+    background:#fff;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+
+}
+
+.month{
+    background:#c6a13a;
+    color:#fff;
+    font-size:28px;
+    padding:18px;
+}
+
+.day{
+    font-size:90px;
+    color:#c6a13a;
+    font-weight:bold;
+    padding:20px 0;
+}
+
+.year{
+    font-size:24px;
+    padding-bottom:10px;
+}
+
+.week{
+    background:#f5f5f5;
+    font-size:22px;
+    padding:18px;
+}
+/* ===== MOBILE ===== */
+
+@media (max-width:768px){
+
+.hero{
+    min-height:100vh;
+    padding:30px 20px;
+}
+
+.hero-content{
+    width:100%;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero h2{
+    font-size:32px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.btn{
+    width:220px;
+    padding:15px;
+}
+
+.card{
+    width:100%;
+    padding:25px;
+}
+
+.photo img{
+    width:220px;
+}
+
+.music .card{
+    padding:30px 20px;
+}
+
+.disc{
+    width:130px;
+    height:130px;
+}
+
+.disc-center{
+    width:45px;
+    height:45px;
+}
+
+iframe{
+    width:100%;
+    height:300px;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+}
